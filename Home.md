@@ -1,14 +1,7 @@
-Welcome to the MOPRED-website wiki!
+# How to Edit the Website
 
-# ToDo
+This wiki will be used to document the structure of the project used to build the [MOPRED website](https://mopred.uni-frankfurt.de/), as well as to provide instructions on how to add content to the page.
 
-- [ ] Twitter und Mailingliste verlinken
-- [ ] Datenschutzseite einfügen?
-- [ ] Safari Hexagon anzeige Fixen
-- [ ] Dokumentation in ReadMe
+## Structure
 
-# Documentation
-
-## Create New Event
-
-...
+## Component Catalogue
